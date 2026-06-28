@@ -1,17 +1,12 @@
 <div align="center">
 
-<h1>Rimjhim Verma</h1>
+# **Rimjhim Verma**
 
-<p><strong>Full Stack Developer · MERN Stack · she/her</strong></p>
+**Full Stack Developer · MERN Stack · she/her**
 
-<p>
-  <a href="https://linkedin.com/in/rimjhim-verma-2552522a5">LinkedIn</a> ·
-  <a href="https://twitter.com/rimjhim303">X / Twitter</a> ·
-  <a href="https://algogirl-portfolio.vercel.app">AlgoGirl Portfolio</a> ·
-  <a href="https://rimjhim-verma-portfolio.vercel.app">Portfolio v2</a>
-</p>
+[LinkedIn](https://linkedin.com/in/rimjhim-verma-2552522a5) · [X / Twitter](https://twitter.com/rimjhimv303) · [AlgoGirl Portfolio](https://algogirl-portfolio.vercel.app) · [Portfolio v2](https://rimjhim-verma-portfolio.vercel.app)
 
-<p><em>Open to internship & SDE roles — remote or Delhi</em></p>
+*Open to internship & SDE roles — remote or Delhi*
 
 </div>
 
@@ -19,17 +14,20 @@
 
 ## About
 
-- 🎓 Final year B.Tech CSE at **JSS College of Technical Education**, Delhi
-- 💻 Full Stack Developer — building real products with the **MERN stack**
-- ⚔️ Solved **300+ problems on LeetCode** and **300+ on GeeksForGeeks**
-- 🔥 **707 GitHub contributions** in the last year
-- 🌱 Currently going deeper into **System Design** and **TypeScript**
-- 🤝 Open to **internship / SDE roles** — remote or Delhi
-- ✨ I build things that need both good engineering and good UX
+-  Final year B.Tech CSE at **JSS College of Technical Education**, Delhi
+-  Full Stack Developer — building real products with the **MERN stack**
+-  Solved **300+ problems on LeetCode** 
+-  **707 GitHub contributions** in the last year
+-  Currently going deeper into **System Design** and **TypeScript**
+-  Open to **internship / SDE roles** — remote or Delhi
+- I build things that need both good engineering and good UX
 
 ---
 
 ## Projects
+
+### [Imagify](https://github.com/Rimjhimv2/Imagify)
+Full-stack AI SaaS app that generates images from text prompts — credit-based system with Razorpay payments and ClipDrop API. · `React` `Vite` `Tailwind CSS` `Node.js` `Express` `MongoDB` `JWT` `Razorpay`
 
 ### [Meetsy App](https://github.com/Rimjhimv2/meetsy-app)
 AI-powered platform that matches learners with compatible study partners. · `TypeScript` `React` `Node.js` `Express` `MongoDB`
@@ -52,15 +50,17 @@ Chrome Extension that auto-pushes accepted LeetCode solutions to GitHub on submi
 
 **Languages** — JavaScript · TypeScript · C++
 
-**Frontend** — React.js · Next.js · Tailwind CSS · HTML · CSS
+**Frontend** — React.js · Next.js · Tailwind CSS · Framer Motion · Vite
 
-**Backend** — Node.js · Express.js · REST APIs · JWT Authentication
+**Backend** — Node.js · Express.js · REST APIs · JWT Authentication · MVC Architecture
 
-**Databases** — MongoDB
+**Databases** — MongoDB · Mongoose
 
-**Tools** — Git · GitHub · Vercel · Postman · VS Code · Chrome Extensions
+**Integrations** — ClipDrop API · Razorpay · GitHub API · Chrome Extensions API
 
-**DSA** — 300+ LeetCode · 300+ GeeksForGeeks · Arrays · Trees · DP · Graphs · Sliding Window · Binary Search
+**Tools** — Git · GitHub · Vercel · Postman · VS Code
+
+**DSA** — 300+ LeetCode · Arrays · Trees · DP · Graphs · Sliding Window · Binary Search
 
 ---
 
@@ -69,14 +69,19 @@ Chrome Extension that auto-pushes accepted LeetCode solutions to GitHub on submi
 | Platform | Solved |
 |---|---|
 | LeetCode | 300+ |
-| GeeksForGeeks | 300+ |
+
 
 ---
 
 ## GitHub Activity
 
+<div align="center">
+
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rimjhimv2&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true)
+
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rimjhimv2&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
 
 ---
 
