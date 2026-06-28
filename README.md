@@ -1,106 +1,85 @@
 <div align="center">
 
-# Hi, I'm Rimjhim Verma 👋
+<h1>Rimjhim Verma</h1>
 
-### Full Stack Developer · MERN Stack · Problem Solver · she/her
+<p><strong>Full Stack Developer · MERN Stack · she/her</strong></p>
 
-🎓 Final Year @ JSS College &nbsp;|&nbsp; ✅ Open to Internships &nbsp;|&nbsp; 📍 Delhi, India
+<p>
+  <a href="https://linkedin.com/in/rimjhim-verma-2552522a5">LinkedIn</a> ·
+  <a href="https://twitter.com/rimjhim303">X / Twitter</a> ·
+  <a href="https://algogirl-portfolio.vercel.app">AlgoGirl Portfolio</a> ·
+  <a href="https://rimjhim-verma-portfolio.vercel.app">Portfolio v2</a>
+</p>
+
+<p><em>Open to internship & SDE roles — remote or Delhi</em></p>
 
 </div>
 
 ---
 
-> *"I build things for the web — from retro Mac OS UIs to full-stack trading platforms. And yes, I also solve DSA at 1am."*
+## About
+
+- 🎓 Final year B.Tech CSE at **JSS College of Technical Education**, Delhi
+- 💻 Full Stack Developer — building real products with the **MERN stack**
+- ⚔️ Solved **300+ problems on LeetCode** and **300+ on GeeksForGeeks**
+- 🔥 **707 GitHub contributions** in the last year
+- 🌱 Currently going deeper into **System Design** and **TypeScript**
+- 🤝 Open to **internship / SDE roles** — remote or Delhi
+- ✨ I build things that need both good engineering and good UX
 
 ---
 
-## 👩‍💻 About me
+## Projects
 
-- 🎓 Final year B.Tech student at **JSS College of Technical Education**
-- 💻 Full Stack Developer — **MERN Stack** is my comfort zone
-- ⚔️ Solved **300+ problems on LeetCode** and **300+ problems on GeeksForGeeks**
-- 🔥 **707 contributions** on GitHub in the last year
-- 🌱 Currently diving deeper into **System Design & advanced TypeScript**
-- 🤝 Actively looking for **internship / SDE roles** — remote or Delhi
-- ✨ I enjoy building projects that are actually useful (and look great too)
+### [Meetsy App](https://github.com/Rimjhimv2/meetsy-app)
+AI-powered platform that matches learners with compatible study partners. · `TypeScript` `React` `Node.js` `Express` `MongoDB`
 
----
+### [ReactChess](https://github.com/Rimjhimv2/ReactChess)
+Full-stack chess app with Stockfish AI opponents, move validation, and JWT auth. · `JavaScript` `React` `Node.js` `Express` `MongoDB`
 
-## ⚔️ DSA & Problem Solving
+### [Zerodha Clone](https://github.com/Rimjhimv2/Zerodha-Clone)
+Stock trading platform with portfolio management, buy/sell simulation, and MVC architecture. · `JavaScript` `React` `Node.js` `MongoDB` `JWT`
 
-| Platform | Problems Solved |
-|----------|----------------|
-| 🧡 LeetCode | 300+ |
-| 🟢 GeeksForGeeks | 300+ |
+### [Retro Portfolio](https://github.com/Rimjhimv2/retro-portfolio)
+Personal portfolio that recreates the Mac OS 9 desktop experience using modern web tech. · `TypeScript` `Next.js` `CSS Animations`
 
-**Topics covered:** Arrays · Strings · Trees · Dynamic Programming · Graphs · Recursion · Hashing · Sliding Window · Binary Search
+### [LeetSync](https://github.com/Rimjhimv2/leetcode-sync)
+Chrome Extension that auto-pushes accepted LeetCode solutions to GitHub on submission. · `JavaScript` `Chrome Extension API` `GitHub API`
 
 ---
 
-## 🚀 Featured Projects
+## Skills
 
-### ♟️ [ReactChess](https://github.com/Rimjhimv2/ReactChess)
-> Full-stack chess application built with the MERN stack — dynamic gameplay, move validation, AI opponents via Stockfish, and JWT authentication.
+**Languages** — JavaScript · TypeScript · C++
 
-`JavaScript` `MongoDB` `Express` `React` `Node.js`
+**Frontend** — React.js · Next.js · Tailwind CSS · HTML · CSS
 
----
+**Backend** — Node.js · Express.js · REST APIs · JWT Authentication
 
-### 📈 [Zerodha Clone](https://github.com/Rimjhimv2/Zerodha-Clone)
-> A full-stack trading platform with JWT authentication, portfolio management, stock buy/sell simulation, and transaction tracking. Built using MVC architecture.
+**Databases** — MongoDB
 
-`JavaScript` `MERN Stack` `JWT` `MVC`
+**Tools** — Git · GitHub · Vercel · Postman · VS Code · Chrome Extensions
 
----
-
-### 🤖 [Meetsy App](https://github.com/Rimjhimv2/meetsy-app)
-> AI-powered community learning platform — learners discover compatible study partners and achieve their goals together using intelligent matching.
-
-`TypeScript` `React` `Node.js` `MongoDB`
+**DSA** — 300+ LeetCode · 300+ GeeksForGeeks · Arrays · Trees · DP · Graphs · Sliding Window · Binary Search
 
 ---
 
-### 🖥️ [Retro Portfolio](https://github.com/Rimjhimv2/retro-portfolio)
-> A portfolio that recreates the classic Macintosh System 7 / Mac OS 9 desktop experience using modern web tech. Nostalgic UI with smooth animations.
+## DSA
 
-`TypeScript` `Next.js` `CSS Animations`
-
----
-
-### 🔌 [LeetSync](https://github.com/Rimjhimv2/leetcode-sync)
-> Chrome Extension that automatically syncs your accepted LeetCode solutions to GitHub the moment you get an "Accepted" verdict.
-
-`JavaScript` `Chrome Extension API` `GitHub API`
+| Platform | Solved |
+|---|---|
+| LeetCode | 300+ |
+| GeeksForGeeks | 300+ |
 
 ---
 
-## 🛠️ Tech Stack
+## GitHub Activity
 
-**Frontend**
-`React.js` · `Next.js` · `TypeScript` · `JavaScript` · `Tailwind CSS` · `HTML` · `CSS`
-
-**Backend & Database**
-`Node.js` · `Express.js` · `MongoDB` · `REST APIs` · `JWT Authentication`
-
-**DSA**
-`LeetCode 300+` · `GeeksForGeeks 300+` · `C++` · `JavaScript`
-
-**Tools & Platforms**
-`Git` · `GitHub` · `Vercel` · `Postman` · `VS Code` · `Chrome Extensions`
-
----
-
-## 📬 Let's Connect
-
-- 💼 [LinkedIn](https://linkedin.com/in/rimjhim-verma-2552522a5)
-- 𝕏 [Twitter / X](https://twitter.com/rimjhim303)
-- 🌐 [Portfolio 1](https://algogirl-portfolio.vercel.app)
-- 🌐 [Portfolio 2](https://rimjhim-verma-portfolio.vercel.app)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rimjhimv2&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rimjhimv2&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
 <div align="center">
-
-💡 *If something I built helped you, drop a ⭐ — it keeps me going at 1am!*
-
+<sub>📍 Delhi, India · B.Tech CSE · JSS College of Technical Education</sub>
 </div>
