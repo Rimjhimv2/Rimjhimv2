@@ -41,9 +41,7 @@ Stock trading platform with portfolio management, buy/sell simulation, and MVC a
 Chrome Extension that auto-pushes accepted LeetCode solutions to GitHub on submission. · `JavaScript` `Chrome Extension API` `GitHub API`
 
 
-### [Meetsy App](https://github.com/Rimjhimv2/meetsy-app)
-AI-powered platform that matches learners with compatible study partners. · `TypeScript` `React` `Node.js` `Express` `MongoDB`
----
+
 
 
 ## Skills
