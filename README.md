@@ -29,22 +29,22 @@
 ### [Imagify](https://github.com/Rimjhimv2/Imagify)
 Full-stack AI SaaS app that generates images from text prompts — credit-based system with Razorpay payments and ClipDrop API. · `React` `Vite` `Tailwind CSS` `Node.js` `Express` `MongoDB` `JWT` `Razorpay`
 
-### [Meetsy App](https://github.com/Rimjhimv2/meetsy-app)
-AI-powered platform that matches learners with compatible study partners. · `TypeScript` `React` `Node.js` `Express` `MongoDB`
 
 ### [ReactChess](https://github.com/Rimjhimv2/ReactChess)
 Full-stack chess app with Stockfish AI opponents, move validation, and JWT auth. · `JavaScript` `React` `Node.js` `Express` `MongoDB`
 
 ### [Zerodha Clone](https://github.com/Rimjhimv2/Zerodha-Clone)
 Stock trading platform with portfolio management, buy/sell simulation, and MVC architecture. · `JavaScript` `React` `Node.js` `MongoDB` `JWT`
-
-### [Retro Portfolio](https://github.com/Rimjhimv2/retro-portfolio)
-Personal portfolio that recreates the Mac OS 9 desktop experience using modern web tech. · `TypeScript` `Next.js` `CSS Animations`
+`TypeScript` `Next.js` `CSS Animations`
 
 ### [LeetSync](https://github.com/Rimjhimv2/leetcode-sync)
 Chrome Extension that auto-pushes accepted LeetCode solutions to GitHub on submission. · `JavaScript` `Chrome Extension API` `GitHub API`
 
+
+### [Meetsy App](https://github.com/Rimjhimv2/meetsy-app)
+AI-powered platform that matches learners with compatible study partners. · `TypeScript` `React` `Node.js` `Express` `MongoDB`
 ---
+
 
 ## Skills
 
