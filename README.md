@@ -1,5 +1,10 @@
 <div align="center">
 
+  <p align="center">
+
+  <img src="https://camo.githubusercontent.com/6d6a0c899bc61b1b24e66c625ff0bac1e0a3f35da419ede087df3f11ce6ad948/68747470733a2f2f692e70696e696d672e636f6d2f6f726967696e616c732f37662f63662f39332f37666366393334616662363535633265306330343039346131353765356334352e676966" width="350" />
+
+</p>
 # **Rimjhim Verma**
 
 **Full Stack Developer · MERN Stack · she/her**
