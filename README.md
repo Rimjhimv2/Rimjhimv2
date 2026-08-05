@@ -11,7 +11,7 @@
 
 **Full Stack Developer · MERN Stack · she/her**
 
-[LinkedIn](https://linkedin.com/in/rimjhim-verma-2552522a5) · [X / Twitter](https://twitter.com/rimjhimv303) · [AlgoGirl Portfolio](https://algogirl-portfolio.vercel.app) · [Portfolio v2](https://rimjhim-verma-portfolio.vercel.app)
+[LinkedIn](https://linkedin.com/in/rimjhim-verma-2552522a5)
 
 *Open to internship & SDE roles — remote or Delhi*
 
@@ -23,9 +23,7 @@
 
 -  Final year B.Tech CSE at **JSS College of Technical Education**, Delhi
 -  Full Stack Developer — building real products with the **MERN stack**
--  Solved **300+ problems on LeetCode** 
--  **707 GitHub contributions** in the last year
--  Currently going deeper into **System Design** and **TypeScript**
+-  Solved **400+ problems on LeetCode** 
 -  Open to **internship / SDE roles** — remote or Delhi
 - I build things that need both good engineering and good UX
 
