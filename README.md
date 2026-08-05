@@ -31,19 +31,19 @@
 
 ## Projects
 
-### [Imagify](https://github.com/Rimjhimv2/Imagify)
-Full-stack AI SaaS app that generates images from text prompts — credit-based system with Razorpay payments and ClipDrop API. · `React` `Vite` `Tailwind CSS` `Node.js` `Express` `MongoDB` `JWT` `Razorpay`
+### [PixelForge-AI](https://github.com/Rimjhimv2/PixelForge-AI)
+PixelForge AI is a full-stack MERN-powered SaaS that turns imagination into images. Type a prompt, watch AI create — with secure auth, credit-based generation, and seamless Razorpay payments built right in. `React` `Vite` `Tailwind CSS` `Node.js` `Express` `MongoDB` `JWT` `Razorpay`
 
 
 ### [ReactChess](https://github.com/Rimjhimv2/ReactChess)
-Full-stack chess app with Stockfish AI opponents, move validation, and JWT auth. · `JavaScript` `React` `Node.js` `Express` `MongoDB`
+A full-stack chess platform built to challenge — Stockfish-powered AI opponents, airtight move validation, and secure JWT authentication in one seamless experience. `JavaScript` `React` `Node.js` `Express` `MongoDB`
 
 ### [Zerodha Clone](https://github.com/Rimjhimv2/Zerodha-Clone)
-Stock trading platform with portfolio management, buy/sell simulation, and MVC architecture. · `JavaScript` `React` `Node.js` `MongoDB` `JWT`
+Trade smart, risk nothing. A full-stack stock trading simulator with real portfolio tracking, live buy/sell execution, and clean MVC architecture under the hood. · `JavaScript` `React` `Node.js` `MongoDB` `JWT`
 `TypeScript` `Next.js` `CSS Animations`
 
 ### [LeetSync](https://github.com/Rimjhimv2/leetcode-sync)
-Chrome Extension that auto-pushes accepted LeetCode solutions to GitHub on submission. · `JavaScript` `Chrome Extension API` `GitHub API`
+Solve it. Submit it. Forget it. A Chrome extension that auto-detects your accepted LeetCode submissions and pushes them straight to GitHub — zero manual copy-paste, ever. · `JavaScript` `Chrome Extension API` `GitHub API`
 
 
 
