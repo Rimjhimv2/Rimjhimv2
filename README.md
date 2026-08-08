@@ -1,95 +1,54 @@
+# Hi, I'm Rimjhim Verma 👋
+
+### Full Stack Developer | MERN | Next.js | TypeScript
+
+I'm a B.Tech CSE student at JSS Academy of Technical Education, Noida,
+focused on building scalable full-stack applications and solving
+data-structure and algorithmic problems.
 
 
-# Hi 👋, I'm Rimjhim Verma
+**Open to Internship & SDE Roles | Full Stack Development**
 
-### Full Stack Developer building real products with the MERN stack
-
-<br/>
-
-![MERN](https://img.shields.io/badge/MERN-Stack-61DAFB?style=for-the-badge&logo=react&logoColor=white)
-![LeetCode](https://img.shields.io/badge/LeetCode-400%2B_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
-![Status](https://img.shields.io/badge/Open_to-Internship_%2F_SDE_Roles-brightgreen?style=for-the-badge)
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/rimjhim-verma-2552522a5)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Rimjhimv2)
-
-*📍 Remote or Delhi · she/her*
-
-</div>
+- 🎓 B.Tech CSE — JSS Academy of Technical Education, Noida
+- 💻 Full Stack Developer
+- 🧩 400+ LeetCode problems solved
+- 🚀 Open to Internship / SDE opportunities
+- 📍 Delhi, India
 
 ---
 
-## 🧭 About Me
+## Tech Stack
 
-- 🎓 Final-year **B.Tech CSE** student at **JSS College of Technical Education**, Delhi
-- 💻 Full Stack Developer — I build production-style apps with the **MERN stack**
-- 🧩 Solved **400+ problems on LeetCode** — strong in Arrays, Trees, DP, Graphs, Sliding Window & Binary Search
-- 🚀 Currently **open to internship / SDE roles** — remote or Delhi
-- 🎯 I care about clean engineering *and* good UX — not just "does it work," but "does it feel right"
+**Languages**  
+C++ · JavaScript · TypeScript
 
----
+**Frontend**  
+React.js · Next.js · HTML · CSS · Tailwind CSS · Vite
 
-## ⚙️ Tech Stack
+**Backend**  
+Node.js · Express.js · REST APIs · JWT
 
-**Languages**
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+**Databases**  
+MongoDB · PostgreSQL · SQL
 
-**Frontend**
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-
-**Backend**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-
-**Database**
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-**Tools & Platforms**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+**Tools & Technologies**  
+Git · GitHub · Postman · Docker · Redis · BullMQ
 
 ---
 
-## 🧠 Problem Solving
+## Problem Solving
 
-| Platform | Solved |
-|:---|:---:|
-| LeetCode | **400+** |
-
-**Focus areas:** Arrays · Trees · Dynamic Programming · Graphs · Sliding Window · Binary Search
+**LeetCode:** 400+ problems solved
 
 ---
 
-## 📊 GitHub Activity
+---
 
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Rimjhimv2&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rimjhimv2&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
+## GitHub
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Rimjhimv2&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
+[GitHub](https://github.com/Rimjhimv2) ·
+[LinkedIn](https://linkedin.com/in/rimjhim-verma-2552522a)
 
 ---
 
-<div align="center">
-
-### 📬 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rimjhim-verma-2552522a5)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rimjhimv2)
-
-<sub>📍 Delhi, India · B.Tech CSE · JSS College of Technical Education</sub>
-
-</div>
+### Let's build something useful.
