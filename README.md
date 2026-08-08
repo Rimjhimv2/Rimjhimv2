@@ -31,49 +31,6 @@
 
 ---
 
-## 🛠️ Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🎨 [PixelForge AI](https://github.com/Rimjhimv2/PixelForge-AI)
-Full-stack MERN SaaS that turns imagination into images. Type a prompt, watch AI create — with secure auth, credit-based generation, and seamless Razorpay payments built right in.
-
-`React` `Vite` `Tailwind CSS` `Node.js` `Express` `MongoDB` `JWT` `Razorpay` `ClipDrop API`
-
-</td>
-<td width="50%" valign="top">
-
-### ♟️ [ReactChess](https://github.com/Rimjhimv2/ReactChess)
-A full-stack chess platform built to challenge — Stockfish-powered AI opponents, airtight move validation, and secure JWT authentication in one seamless experience.
-
-`JavaScript` `React` `Node.js` `Express` `MongoDB` `Stockfish`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📈 [Zerodha Clone](https://github.com/Rimjhimv2/Zerodha-Clone)
-A full-stack stock trading simulator with real portfolio tracking, live buy/sell execution, and clean MVC architecture under the hood.
-
-`JavaScript` `React` `Node.js` `MongoDB` `JWT` `MVC`
-
-</td>
-<td width="50%" valign="top">
-
-### 🔄 [LeetSync](https://github.com/Rimjhimv2/leetcode-sync)
-A Chrome extension that auto-detects accepted LeetCode submissions and pushes them straight to GitHub — zero manual copy-paste, ever.
-
-`JavaScript` `Chrome Extension API` `GitHub API`
-
-</td>
-</tr>
-</table>
-
----
-
 ## ⚙️ Tech Stack
 
 **Languages**
