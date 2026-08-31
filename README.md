@@ -26,6 +26,7 @@
 - 🧩 Solved **400+ problems on LeetCode** — strong in Arrays, Trees, DP, Graphs, Sliding Window & Binary Search
 - 🚀 Currently **open to internship / SDE roles** — remote or Delhi
 - 🎯 I care about clean engineering *and* good UX — not just "does it work," but "does it feel right"
+- ![Profile Views](https://komarev.com/ghpvc/?username=RimjhimV2&color=blue)
 
 ---
 
